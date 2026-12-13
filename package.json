@@ -1,0 +1,18 @@
+{
+  "name": "steelframe-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Industrial architectural design tool for shipping containers, Quonset huts, and steel buildings",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
